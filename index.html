@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proyecto Web: HTML, CSS y JavaScript</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      margin: 0;
+    }
+
+    header {
+      background-color: #007BFF;
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+
+    main {
+      padding: 2em;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section {
+      margin-bottom: 2em;
+      background-color: white;
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #007BFF;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    pre {
+      background-color: #f0f0f0;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+
+    button {
+      background-color: #28a745;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #f1f1f1;
+      padding: 1em;
+      font-size: 0.9em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Proyecto Web Educativo</h1>
+    <p>HTML, CSS y JavaScript - Conocimiento Básico</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>¿Qué es HTML?</h2>
+      <p><strong>HTML (HyperText Markup Language)</strong> es un lenguaje de marcado que define la estructura del contenido en una página web.</p>
+      <h3>Características:</h3>
+      <ul>
+        <li>No es un lenguaje de programación, sino de estructura.</li>
+        <li>Define la semántica del contenido: encabezados, listas, tablas, formularios, etc.</li>
+        <li>Utiliza etiquetas como <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;a&gt;</code> para mostrar textos, imágenes, enlaces, etc.</li>
+      </ul>
+      <h3>Ejemplo:</h3>
+      <pre><code>&lt;h1&gt;Hola mundo&lt;/h1&gt;
+&lt;p&gt;Este es un párrafo&lt;/p&gt;
+&lt;a href="https://example.com"&gt;Visítanos&lt;/a&gt;</code></pre>
+      <p><strong>Aplicación:</strong> Sin HTML, una web no tendría contenido visible ni estructura.</p>
+    </section>
+
+    <section>
+      <h2>¿Qué es CSS?</h2>
+      <p><strong>CSS (Cascading Style Sheets)</strong> es un lenguaje que permite dar estilo al contenido estructurado con HTML.</p>
+      <h3>Características:</h3>
+      <ul>
+        <li>Se aplica en cascada: los estilos más específicos sobrescriben los generales.</li>
+        <li>Permite cambiar colores, tipografías, márgenes, tamaños, animaciones y diseño responsivo.</li>
+        <li>Puede aplicarse de forma en línea, interna o externa (lo más recomendado).</li>
+      </ul>
+      <h3>Ejemplo:</h3>
+      <pre><code>p {
+  color: blue;
+  font-size: 16px;
+}</code></pre>
+    </section>
+
+    <section>
+      <h2>¿Qué es JavaScript?</h2>
+      <p><strong>JavaScript</strong> es un lenguaje de programación que añade interactividad y lógica a las páginas web.</p>
+      <h3>Características:</h3>
+      <ul>
+        <li>Es un lenguaje interpretado y dinámico.</li>
+        <li>Permite validar formularios, mostrar alertas, controlar animaciones y cambiar contenido sin recargar la página.</li>
+        <li>Se puede usar tanto en el navegador como en el servidor.</li>
+      </ul>
+      <h3>Ejemplo:</h3>
+      <pre><code>function saludar() {
+  alert("¡Hola desde JavaScript!");
+}</code></pre>
+      <p><strong>Aplicación:</strong> JS es lo que permite que un sitio web sea dinámico e interactivo, respondiendo a las acciones del usuario en tiempo real.</p>
+    </section>
+
+    <section>
+      <h2>Ejemplo práctico interactivo</h2>
+      <p>Presiona el botón para ver una acción en JavaScript:</p>
+      <button onclick="mostrarMensaje()">Haz clic aquí</button>
+      <p id="mensaje"></p>
+    </section>
+
+    <section>
+      <h2>Conclusión</h2>
+      <p>HTML, CSS y JavaScript son las tres tecnologías esenciales para construir sitios web. Juntas, permiten crear contenido estructurado, con estilo visual y funcionalidades interactivas. Dominar estos lenguajes es el primer paso para convertirte en desarrollador web.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    Proyecto elaborado como parte de un trabajo académico – 2025
+  </footer>
+
+  <script>
+    function mostrarMensaje() {
+      const mensaje = document.getElementById("mensaje");
+      mensaje.innerText = "¡Este mensaje fue generado usando JavaScript!";
+    }
+  </script>
+
+</body>
+</html>
